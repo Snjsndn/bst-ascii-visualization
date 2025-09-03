@@ -1,0 +1,23 @@
+[project]
+name = "rbtviz"
+version = "0.1.0"
+description = "Python CLI Red-Black Tree with ASCII visualization"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Scout AI" }
+]
+keywords = ["red-black-tree", "bst", "visualization", "cli", "ascii"]
+
+[project.scripts]
+rbtviz = "cli.main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
